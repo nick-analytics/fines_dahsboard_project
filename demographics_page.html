@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Demographics 2023</title>
+  <link rel="stylesheet" href="CSS/mainStyles.css" />
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <a href="index.html" class="logo-link">
+      <img src="images/aus_image.png" alt="Australian Logo">
+    </a>
+    <div class="gov-title" role="heading" aria-level="1">Speeding Infringements Dashboard</div>
+  </header>
+
+  <section class="filters-bar" role="region" aria-label="Filter Controls">
+    <div class="filter-actions">
+      <a href="index.html">
+        <button class="reset-btn" aria-label="Back to main dashboard page">Back</button>
+      </a>
+      <button id="jurisdiction-btn" class="reset-btn active-map" aria-pressed="true" aria-label="View data by jurisdiction">Jurisdiction</button>
+      <button id="location-btn" class="reset-btn map-toggle" aria-pressed="false" aria-label="View data by location">Location</button>
+    </div>
+
+    <div id="age-buttons" class="filter-button-group" role="group" aria-label="Age group filters">
+      <!-- JS will populate buttons here -->
+    </div>
+
+    <div id="detection-filter" class="filter-button-group" role="group" aria-label="Detection method filters">
+      <!-- JS will populate buttons here -->
+    </div>
+
+    <button id="reset-summary" aria-label="Reset the summary charts to national totals">Reset Summary</button>
+  </section>
+
+  <main class="charts-grid demographics-layout" role="main">
+
+    <div id="jurisdiction-map-container" class="map-container">
+      <section class="chart map-section" aria-labelledby="jurisdiction-map-title">
+        <h3 id="jurisdiction-map-title">Heat Map based on raw fine counts</h3>
+        <p class="map-note">Click on the map to filter data by jurisdiction.</p>
+        <p class="map-note">*Queensland does not record age data.</p>
+        <svg id="map-svg" role="img" aria-label="Jurisdiction-based heatmap of fine counts" tabindex="0"></svg>
+        <div id="jurisdiction-tooltip" style="position: absolute; visibility: hidden; background: white; padding: 5px; border: 1px solid #ccc;" aria-hidden="true"></div>
+        <div id="map-legend" class="map-legend" aria-label="Jurisdiction heatmap legend"></div>
+      </section>
+    </div>
+
+    <div id="location-map-container" class="map-container hidden">
+      <section class="chart map-section" aria-labelledby="location-map-title">
+        <h3 id="location-map-title">Location Heat Map</h3>
+        <p class="map-note">Click on the map to filter data by location.</p>
+        <svg id="location-map-svg" role="img" aria-label="Location-based heatmap of fine counts" tabindex="0"></svg>
+        <div id="location-tooltip" style="position: absolute; visibility: hidden; background: white; padding: 5px; border: 1px solid #ccc;" aria-hidden="true"></div>
+        <div id="location-legend" class="map-legend" aria-label="Location heatmap legend"></div>
+      </section>
+    </div>
+
+    <section class="chart" aria-labelledby="summary-bar-title">
+      <h3 id="summary-bar-title">Summary Bar</h3>
+      <div class="summary-bar-demographics" id="summary-bar" role="region" aria-label="Summary by jurisdiction or location"></div>
+      <div id="age-breakdown-bar" class="chart full-width" role="region" aria-label="Bar chart of age group breakdowns"></div>
+    </section>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3"></script>
+  <script src="JS/shared-const.js"></script>
+  <script src="JS/load-data.js"></script>
+  <script src="JS/filters.js"></script>
+  <script src="JS/states_map.js"></script>
+  <script src="JS/location_map.js"></script>
+  <script src="JS/main.js"></script>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p>© 2025 Dylan Di Salvo and Nicholas Callus</p>
+        <p>Data source: <a href="https://www.bitre.gov.au/publications/2024/road-safety-enforcement-data" target="_blank" rel="noopener">BITRE Road Safety Data 2024</a></p>
+      </div>
+      <div class="footer-right">
+        Image Logo royalty free: <a href="https://www.vecteezy.com/free-png/australia" target="_blank" rel="noopener">vecteezy.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

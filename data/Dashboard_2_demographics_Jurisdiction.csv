@@ -1,0 +1,84 @@
+"JURISDICTION","AGE_GROUP","Detection_Category","Sum(FINES)"
+"ACT","0-16","Police Issued",17
+"ACT","0-16","Software Detection",6
+"ACT","17-25","Police Issued",648
+"ACT","17-25","Software Detection",7831
+"ACT","26-39","Police Issued",718
+"ACT","26-39","Software Detection",19121
+"ACT","40-64","Police Issued",479
+"ACT","40-64","Software Detection",30605
+"ACT","65 and over","Police Issued",32
+"ACT","65 and over","Software Detection",9870
+"ACT","Unknown","Software Detection",1124
+"NSW","0-16","Police Issued",96
+"NSW","17-25","Police Issued",43343
+"NSW","26-39","Police Issued",60211
+"NSW","40-64","Police Issued",59417
+"NSW","65 and over","Police Issued",11740
+"NSW","Unknown","Software Detection",705834
+"NT","0-16","Police Issued",6
+"NT","0-16","Software Detection",21
+"NT","17-25","Police Issued",673
+"NT","17-25","Software Detection",4846
+"NT","26-39","Police Issued",1308
+"NT","26-39","Software Detection",12975
+"NT","40-64","Police Issued",1146
+"NT","40-64","Software Detection",16413
+"NT","65 and over","Police Issued",200
+"NT","65 and over","Software Detection",3918
+"NT","Unknown","Police Issued",1
+"NT","Unknown","Software Detection",1414
+"QLD","Unknown","Police Issued",117112
+"QLD","Unknown","Software Detection",743514
+"SA","0-16","Police Issued",9
+"SA","0-16","Software Detection",9
+"SA","17-25","Police Issued",8543
+"SA","17-25","Software Detection",14960
+"SA","26-39","Police Issued",15231
+"SA","26-39","Software Detection",41117
+"SA","40-64","Police Issued",19290
+"SA","40-64","Software Detection",70746
+"SA","65 and over","Police Issued",5121
+"SA","65 and over","Software Detection",23259
+"SA","Unknown","Police Issued",24
+"SA","Unknown","Software Detection",4410
+"TAS","0-16","Police Issued",3
+"TAS","0-16","Software Detection",6
+"TAS","17-25","Police Issued",3588
+"TAS","17-25","Software Detection",5016
+"TAS","26-39","Police Issued",6308
+"TAS","26-39","Software Detection",13978
+"TAS","40-64","Police Issued",7281
+"TAS","40-64","Software Detection",19045
+"TAS","65 and over","Police Issued",1967
+"TAS","65 and over","Software Detection",6820
+"TAS","Unknown","Police Issued",6
+"TAS","Unknown","Software Detection",19
+"VIC","0-16","Police Issued",8
+"VIC","17-25","Police Issued",22332
+"VIC","17-25","Software Detection",70455
+"VIC","26-39","Police Issued",42583
+"VIC","26-39","Software Detection",269775
+"VIC","40-64","Police Issued",46370
+"VIC","40-64","Software Detection",442422
+"VIC","65 and over","Police Issued",10189
+"VIC","65 and over","Software Detection",136062
+"VIC","Unknown","Police Issued",32
+"VIC","Unknown","Software Detection",256617
+"WA","0-16","Other",0
+"WA","0-16","Police Issued",3
+"WA","0-16","Software Detection",16
+"WA","17-25","Other",0
+"WA","17-25","Police Issued",8367
+"WA","17-25","Software Detection",85686
+"WA","26-39","Other",0
+"WA","26-39","Police Issued",17462
+"WA","26-39","Software Detection",228619
+"WA","40-64","Other",0
+"WA","40-64","Police Issued",20366
+"WA","40-64","Software Detection",353126
+"WA","65 and over","Other",0
+"WA","65 and over","Police Issued",3941
+"WA","65 and over","Software Detection",87457
+"WA","Unknown","Police Issued",2
+"WA","Unknown","Software Detection",276

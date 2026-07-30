@@ -1,0 +1,49 @@
+"YEAR","LOCATION","AGE_GROUP","Detection category","Sum(FINES)"
+"2023","Inner Regional Australia","0-16","Police Issued",35
+"2023","Inner Regional Australia","17-25","Police Issued",26018
+"2023","Inner Regional Australia","17-25","Software Detection",10096
+"2023","Inner Regional Australia","26-39","Police Issued",43758
+"2023","Inner Regional Australia","26-39","Software Detection",38326
+"2023","Inner Regional Australia","40-64","Police Issued",45252
+"2023","Inner Regional Australia","40-64","Software Detection",62049
+"2023","Inner Regional Australia","65 and over","Police Issued",10882
+"2023","Inner Regional Australia","65 and over","Software Detection",24389
+"2023","Inner Regional Australia","Unknown","Police Issued",10
+"2023","Inner Regional Australia","Unknown","Software Detection",34600
+"2023","Major Cities of Australia","0-16","Police Issued",30
+"2023","Major Cities of Australia","0-16","Software Detection",6
+"2023","Major Cities of Australia","17-25","Police Issued",33669
+"2023","Major Cities of Australia","17-25","Software Detection",65858
+"2023","Major Cities of Australia","26-39","Police Issued",46734
+"2023","Major Cities of Australia","26-39","Software Detection",241743
+"2023","Major Cities of Australia","40-64","Police Issued",45692
+"2023","Major Cities of Australia","40-64","Software Detection",396714
+"2023","Major Cities of Australia","65 and over","Police Issued",7194
+"2023","Major Cities of Australia","65 and over","Software Detection",116266
+"2023","Major Cities of Australia","Unknown","Police Issued",18
+"2023","Major Cities of Australia","Unknown","Software Detection",215130
+"2023","Outer Regional Australia","0-16","Police Issued",6
+"2023","Outer Regional Australia","17-25","Police Issued",5583
+"2023","Outer Regional Australia","17-25","Software Detection",1052
+"2023","Outer Regional Australia","26-39","Police Issued",11166
+"2023","Outer Regional Australia","26-39","Software Detection",3934
+"2023","Outer Regional Australia","40-64","Police Issued",13233
+"2023","Outer Regional Australia","40-64","Software Detection",6740
+"2023","Outer Regional Australia","65 and over","Police Issued",3201
+"2023","Outer Regional Australia","65 and over","Software Detection",2915
+"2023","Outer Regional Australia","Unknown","Police Issued",3
+"2023","Outer Regional Australia","Unknown","Software Detection",4009
+"2023","Remote Australia","17-25","Police Issued",272
+"2023","Remote Australia","17-25","Software Detection",1
+"2023","Remote Australia","26-39","Police Issued",592
+"2023","Remote Australia","26-39","Software Detection",1
+"2023","Remote Australia","40-64","Police Issued",753
+"2023","Remote Australia","40-64","Software Detection",3
+"2023","Remote Australia","65 and over","Police Issued",175
+"2023","Remote Australia","65 and over","Software Detection",1
+"2023","Remote Australia","Unknown","Software Detection",1
+"2023","Very Remote Australia","0-16","Police Issued",1
+"2023","Very Remote Australia","17-25","Police Issued",31
+"2023","Very Remote Australia","26-39","Police Issued",78
+"2023","Very Remote Australia","40-64","Police Issued",78
+"2023","Very Remote Australia","65 and over","Police Issued",10

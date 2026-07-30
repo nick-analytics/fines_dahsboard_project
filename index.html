@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Speeding Dashboard</title>
+  <link rel="stylesheet" href="CSS/mainStyles.css" />
+</head>
+<body>
+
+  <!-- Skip link for keyboard navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="logo-link">
+      <img src="images/aus_image.png" alt="Australian Logo" />
+    </div>
+    <h1 class="gov-title">Speeding Infringements Dashboard</h1>
+  </header>
+
+  <nav class="filters-bar" aria-label="Dashboard Filters">
+    <div class="dropdown">
+      <button class="dropdown-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="jurisdiction-group">Jurisdiction ▼</button>
+      <div class="dropdown-menu" id="jurisdiction-group" role="listbox" tabindex="-1">
+        
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="year-group">Year ▼</button>
+      <div class="dropdown-menu" id="year-group" role="listbox" tabindex="-1">
+        
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="method-group">Detection Method ▼</button>
+      <div class="dropdown-menu" id="method-group" role="listbox" tabindex="-1">
+        
+      </div>
+    </div>
+
+    <div class="filter-actions">
+      <button class="reset-btn" aria-label="Reset all filters">Reset Filters</button>
+      <a href="demographics_page.html">
+        <button class="demographics-btn" aria-label="Go to 2023 Demographics Page">Demographics 2023</button>
+      </a>
+    </div>
+
+    <div class="filter-actions">
+      <button class="reset-btn" aria-label="Show notes">Notes</button>
+    </div>
+  </nav>
+
+  <section class="dynamic-summary" aria-label="Fines Summary">
+    <div class="summary-card total-card">
+      <div class="summary-number" id="total-fines" aria-live="polite">0</div>
+      <div class="summary-label">Speeding infringements, <span id="summary-year-label">—</span></div>
+    </div>
+
+    <div class="summary-row">
+      <div class="summary-card small-card">
+        <div class="small-number" id="police-fines" aria-live="polite">0</div>
+        <div class="small-label">Police fines</div>
+      </div>
+      <div class="summary-card small-card">
+        <div class="small-number" id="camera-fines" aria-live="polite">0</div>
+        <div class="small-label">Camera fines</div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="charts-grid">
+    <section class="chart two-col" aria-labelledby="chart-title-1">
+      <h2 id="chart-title-1">Annual Fines from Speeding</h2>
+      <div class="chart-and-summary">
+        <svg id="speeding-summary-chart" width="100%" height="200" class="chart-placeholder" role="img" aria-labelledby="chart-title-1"></svg>
+      </div>
+    </section>
+
+    <section class="chart summary-cards" aria-labelledby="chart-title-2">
+      <h2 id="chart-title-2">Top 3 Years with Most Fines</h2>
+      <div class="top-years-summary">
+       
+      </div>
+    </section>
+
+    <section class="chart" aria-labelledby="chart-title-3">
+      <h2 id="chart-title-3">Annual Fines by Jurisdiction</h2>
+      <svg id="jurisdiction-line-chart" width="100%" height="200" class="chart-placeholder" role="img" aria-labelledby="chart-title-3"></svg>
+    </section>
+
+    <section class="chart" aria-labelledby="chart-title-4">
+      <h2 id="chart-title-4">Fines per 10,000 Driver Licenses by Jurisdiction</h2>
+      <svg id="percapita-bar-chart" width="100%" height="200" class="chart-placeholder" role="img" aria-labelledby="chart-title-4"></svg>
+    </section>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="JS/shared-const.js"></script>
+  <script src="JS/load-data.js"></script>
+  <script src="JS/filters.js"></script>
+  <script src="script.js"></script>
+  <script src="JS/main.js"></script>
+
+  <div id="tooltip" role="tooltip"></div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p>© 2025 Dylan Di Salvo and Nicholas Callus</p>
+        <p>
+          Data source: 
+          <a href="https://www.bitre.gov.au/publications/2024/road-safety-enforcement-data" target="_blank" rel="noopener">BITRE</a>
+        </p>
+      </div>
+      <div class="footer-right">
+        Logo image (royalty free): 
+        <a href="https://www.vecteezy.com/free-png/australia" target="_blank" rel="noopener">Vecteezy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
