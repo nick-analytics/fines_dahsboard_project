@@ -171,7 +171,7 @@
   // 3) LOAD CSV + INITIALIZE
   // ========================================================
   // Expected columns: YEAR, JURISDICTION, Detection_Category, FINES, Fines_per_10k
-  d3.csv("Data/Dashboard_1.csv", d => ({
+  d3.csv("data/Dashboard_1.csv", d => ({
     year: +d.YEAR,
     jurisdiction: d.JURISDICTION,
     method: d.Detection_Category,
